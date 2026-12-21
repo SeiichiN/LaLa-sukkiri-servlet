@@ -36,6 +36,11 @@ public class UranaiServlet extends HttpServlet {
 		out.println("</head><body>");
 		out.println("<p>" + today + "の運勢は「" + luck + "」です</p>");
 		out.println("</body></html>");
-	}
+	} // doGet end
 
-}
+	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		System.out.println("よく来たね");
+		doGet(request, response);
+	}	
+	
+}  // servlet end
