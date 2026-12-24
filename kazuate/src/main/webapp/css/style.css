@@ -1,0 +1,28 @@
+@charset "UTF-8";
+
+body, h1, h2, h3, p, ul {
+	margin: 0;
+}
+
+header, 
+footer {
+	background-color: lightblue;
+	padding: 1rem 0;
+}
+
+header h1,
+main {
+	width: 600px;
+	margin: 0 auto;
+}
+
+header {
+	margin-bottom: 1rem;
+}
+
+footer {
+	width: 100%;
+	text-align: center;
+	position: fixed;
+	bottom: 0;
+}
